@@ -1,0 +1,50 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Streamlit
+streamlit.log
+.streamlit/
+credentials.toml
+config.toml
+
+# Virtual Environments
+venv/
+.venv/
+env/
+.env/
+venv.bak/
+env.bak/
+
+# Temporary files
+jules-scratch/
+
+# IDE / Editor specific
+.vscode/
+.idea/
+*.swp
+*.swo
